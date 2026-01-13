@@ -13,7 +13,7 @@ class InsertusingPreparedStatement {
             PreparedStatement prtm = con.prepareStatement(query);
 
             prtm.setInt(1,101);
-            prtm.setString(2, "Charu");
+            prtm.setString(2, "Kritika");
             prtm.setInt(3, 22);
             prtm.executeUpdate();
 
